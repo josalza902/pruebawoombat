@@ -1,0 +1,4 @@
+{
+    "editor.defaultFormatter": "mikoz.black-py",
+    "editor.formatOnType": true
+}

@@ -1,0 +1,9 @@
+# Archivos y carpetas generados por entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos de caché y específicos de Python
+__pycache__/
+*.pyc
+*.log
